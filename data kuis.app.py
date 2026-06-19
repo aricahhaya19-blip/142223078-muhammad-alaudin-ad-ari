@@ -1,9 +1,18 @@
-<!DOCTYPE html>
+import streamlit as st
+import streamlit.components.v1 as components
+
+st.set_page_config(
+    page_title="Kurangi Kantong Plastik - Mulai Dari Kita",
+    page_icon="🛍️",
+    layout="wide"
+)
+
+html_content = """<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kurangi Kantong Plastik – Mulai Dari Kita</title>
+<title>Kurangi Kantong Plastik - Mulai Dari Kita</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -18,9 +27,7 @@
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   html { scroll-behavior: smooth; }
-
   body {
     font-family: 'DM Sans', sans-serif;
     background: var(--putih);
@@ -210,7 +217,6 @@
   .survey-section .section-title { color: var(--krem); }
   .survey-section .section-title em { color: var(--kuning); }
   .survey-section .section-desc { color: rgba(245,240,232,0.7); }
-
   .survey-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -376,7 +382,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="nav-logo">Bijak<span>Plastik</span></div>
   <ul>
@@ -387,20 +392,18 @@
   </ul>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
   <div class="leaf-bg"></div>
-  <div class="hero-emoji">🛍️</div>
+  <div class="hero-emoji">&#128717;</div>
   <h1>Saatnya Kita <em>Bijak</em><br>Soal Kantong Plastik</h1>
-  <p>Setiap hari, jutaan kantong plastik berakhir di lingkungan kita. Mulai dari pasar tradisional hingga supermarket modern — saatnya kita berubah bersama.</p>
+  <p>Setiap hari, jutaan kantong plastik berakhir di lingkungan kita. Mulai dari pasar tradisional hingga supermarket modern &mdash; saatnya kita berubah bersama.</p>
   <div class="hero-cta">
     <a href="#survei" class="btn-utama">Lihat Data Survei</a>
     <a href="#tips" class="btn-outline">Tips Mengurangi Plastik</a>
   </div>
-  <div class="scroll-arrow">↓</div>
+  <div class="scroll-arrow">&#8595;</div>
 </section>
 
-<!-- STATS -->
 <div class="stats-strip">
   <div class="stat-item">
     <div class="stat-num">12,4 Jt</div>
@@ -408,7 +411,7 @@
   </div>
   <div class="stat-item">
     <div class="stat-num">80%</div>
-    <div class="stat-label">Berasal dari kemasan & kantong belanja</div>
+    <div class="stat-label">Berasal dari kemasan &amp; kantong belanja</div>
   </div>
   <div class="stat-item">
     <div class="stat-num">500 th</div>
@@ -420,46 +423,41 @@
   </div>
 </div>
 
-<!-- DAMPAK -->
 <section class="dampak-section" id="dampak">
-  <div class="section-tag">⚠ Dampak Lingkungan</div>
+  <div class="section-tag">&#9888; Dampak Lingkungan</div>
   <h2 class="section-title">Mengapa Kantong Plastik <em>Berbahaya?</em></h2>
   <p class="section-desc">Plastik sekali pakai merusak ekosistem darat, sungai, dan laut. Dampaknya nyata dan bisa dirasakan generasi mendatang.</p>
-
   <div class="dampak-grid">
     <div class="dampak-card reveal">
-      <div class="dampak-icon">🌊</div>
+      <div class="dampak-icon">&#127754;</div>
       <h3>Mencemari Perairan</h3>
       <p>Kantong plastik mencemari sungai dan laut, mengancam kehidupan biota air. Ikan dan penyu kerap memakan plastik yang terlihat seperti makanan mereka.</p>
     </div>
     <div class="dampak-card reveal">
-      <div class="dampak-icon">🌍</div>
+      <div class="dampak-icon">&#127758;</div>
       <h3>Merusak Tanah</h3>
       <p>Plastik yang terkubur di tanah menghambat penyerapan air dan nutrisi. Mikroplastik dari plastik yang terurai masuk ke dalam rantai makanan kita.</p>
     </div>
     <div class="dampak-card reveal">
-      <div class="dampak-icon">💨</div>
+      <div class="dampak-icon">&#128168;</div>
       <h3>Emisi Karbon</h3>
       <p>PBB memperkirakan plastik menyumbang lebih dari 15% emisi karbon metana dari sampah global, mempercepat perubahan iklim yang sudah mengkhawatirkan.</p>
     </div>
     <div class="dampak-card reveal">
-      <div class="dampak-icon">🐾</div>
+      <div class="dampak-icon">&#128062;</div>
       <h3>Ancam Keanekaragaman Hayati</h3>
       <p>Satwa liar kerap terjerat atau menelan sampah plastik. Lebih dari 800 spesies hewan terdampak oleh polusi plastik di seluruh dunia.</p>
     </div>
   </div>
 </section>
 
-<!-- SURVEI -->
 <section class="survey-section" id="survei">
-  <div class="section-tag">📊 Hasil Survei</div>
+  <div class="section-tag">&#128202; Hasil Survei</div>
   <h2 class="section-title">Data Nyata dari <em>Masyarakat Kita</em></h2>
   <p class="section-desc">Survei dilakukan terhadap 42 responden dari berbagai usia dan latar belakang pekerjaan mengenai kebiasaan penggunaan kantong plastik saat berbelanja.</p>
-
   <div class="survey-grid">
-    <!-- P2: Kantong plastik pasar tradisional -->
     <div class="survey-card reveal">
-      <h4>🏪 Penggunaan kantong plastik saat belanja di Pasar Tradisional</h4>
+      <h4>&#127978; Penggunaan kantong plastik saat belanja di Pasar Tradisional</h4>
       <div class="bar-item">
         <div class="bar-label-row"><span class="bar-label">Sangat Sering</span><span class="bar-pct">33%</span></div>
         <div class="bar-track"><div class="bar-fill" style="--target-width:33%"></div></div>
@@ -481,10 +479,8 @@
         <div class="bar-track"><div class="bar-fill" style="--target-width:2%"></div></div>
       </div>
     </div>
-
-    <!-- P5: Kantong plastik pasar modern -->
     <div class="survey-card reveal">
-      <h4>🏬 Penggunaan kantong plastik saat belanja di Pasar Modern</h4>
+      <h4>&#127983; Penggunaan kantong plastik saat belanja di Pasar Modern</h4>
       <div class="bar-item">
         <div class="bar-label-row"><span class="bar-label">Sering</span><span class="bar-pct">33%</span></div>
         <div class="bar-track"><div class="bar-fill" style="--target-width:33%"></div></div>
@@ -506,10 +502,8 @@
         <div class="bar-track"><div class="bar-fill" style="--target-width:7%"></div></div>
       </div>
     </div>
-
-    <!-- P7: Setuju plastik cemari lingkungan -->
     <div class="survey-card reveal">
-      <h4>♻️ Kantong plastik dapat mencemari lingkungan</h4>
+      <h4>&#9851; Kantong plastik dapat mencemari lingkungan</h4>
       <div class="bar-item">
         <div class="bar-label-row"><span class="bar-label">Sangat Setuju</span><span class="bar-pct">60%</span></div>
         <div class="bar-track"><div class="bar-fill" style="--target-width:60%"></div></div>
@@ -527,10 +521,8 @@
         <div class="bar-track"><div class="bar-fill" style="--target-width:2%"></div></div>
       </div>
     </div>
-
-    <!-- P10: Setuju pembatasan di pasar modern -->
     <div class="survey-card reveal">
-      <h4>🚫 Setuju pembatasan kantong plastik di Pasar Modern</h4>
+      <h4>&#128683; Setuju pembatasan kantong plastik di Pasar Modern</h4>
       <div class="bar-item">
         <div class="bar-label-row"><span class="bar-label">Sangat Setuju</span><span class="bar-pct">43%</span></div>
         <div class="bar-track"><div class="bar-fill" style="--target-width:43%"></div></div>
@@ -551,104 +543,98 @@
   </div>
 </section>
 
-<!-- PERBANDINGAN -->
 <section class="perbandingan-section" id="perbandingan">
-  <div class="section-tag">🆚 Perbandingan</div>
+  <div class="section-tag">&#128178; Perbandingan</div>
   <h2 class="section-title">Pasar Tradisional vs <em>Pasar Modern</em></h2>
   <p class="section-desc">Pola penggunaan kantong plastik berbeda di antara dua jenis tempat belanja. Yuk kenali datanya!</p>
-
   <div class="pasar-grid">
     <div class="pasar-card tradisional reveal">
-      <div class="pasar-badge">🛒 Pasar Tradisional</div>
+      <div class="pasar-badge">&#128717; Pasar Tradisional</div>
       <h3>Kebiasaan di Pasar Tradisional</h3>
       <div class="big-pct">66%</div>
       <p class="big-pct-label">responden sering atau sangat sering pakai kantong plastik</p>
       <br>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">📦</span>
+        <span class="pasar-stat-icon">&#128230;</span>
         <p><strong>45%</strong> responden hanya kadang-kadang berbelanja di pasar tradisional</p>
       </div>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">👜</span>
+        <span class="pasar-stat-icon">&#128092;</span>
         <p>Hanya <strong>19%</strong> yang sering atau sangat sering membawa tas belanja sendiri</p>
       </div>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">✅</span>
+        <span class="pasar-stat-icon">&#9989;</span>
         <p><strong>62%</strong> setuju atau sangat setuju pembatasan kantong plastik di sini</p>
       </div>
     </div>
-
     <div class="pasar-card modern reveal">
-      <div class="pasar-badge">🏬 Pasar Modern</div>
+      <div class="pasar-badge">&#127983; Pasar Modern</div>
       <h3>Kebiasaan di Pasar Modern</h3>
       <div class="big-pct">57%</div>
       <p class="big-pct-label">responden sering atau sangat sering pakai kantong plastik</p>
       <br>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">🛍️</span>
+        <span class="pasar-stat-icon">&#128717;</span>
         <p><strong>55%</strong> responden sering atau sangat sering berbelanja di pasar modern</p>
       </div>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">👜</span>
+        <span class="pasar-stat-icon">&#128092;</span>
         <p>Sebanyak <strong>33%</strong> sudah sering atau sangat sering bawa tas sendiri</p>
       </div>
       <div class="pasar-stat">
-        <span class="pasar-stat-icon">✅</span>
+        <span class="pasar-stat-icon">&#9989;</span>
         <p><strong>72%</strong> setuju atau sangat setuju pembatasan di pasar modern</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TIPS -->
 <section class="tips-section" id="tips">
-  <div class="section-tag">💡 Solusi</div>
+  <div class="section-tag">&#128161; Solusi</div>
   <h2 class="section-title">Langkah Kecil, Dampak <em>Besar</em></h2>
   <p class="section-desc">Mengurangi kantong plastik tidak harus rumit. Berikut cara mudah yang bisa langsung kamu terapkan mulai hari ini.</p>
-
   <div class="tips-grid">
     <div class="tip-card reveal">
       <span class="tip-num">1</span>
-      <span class="tip-emoji">👜</span>
+      <span class="tip-emoji">&#128092;</span>
       <h4>Bawa Tas Sendiri</h4>
       <p>Siapkan tas kain (tote bag), spunbond, atau paperbag di tas kamu. Letakkan di tempat yang mudah dijangkau agar tidak terlupa.</p>
     </div>
     <div class="tip-card reveal">
       <span class="tip-num">2</span>
-      <span class="tip-emoji">🧺</span>
+      <span class="tip-emoji">&#129522;</span>
       <h4>Gunakan Keranjang Belanja</h4>
       <p>Keranjang belanja rotan atau plastik reusable sangat praktis untuk berbelanja di pasar tradisional dan tahan lama digunakan bertahun-tahun.</p>
     </div>
     <div class="tip-card reveal">
       <span class="tip-num">3</span>
-      <span class="tip-emoji">📣</span>
+      <span class="tip-emoji">&#128227;</span>
       <h4>Ajak Orang Sekitar</h4>
       <p>Bagikan kebiasaan baik ini kepada keluarga, teman, dan tetangga. Perubahan kolektif dimulai dari percakapan kecil di rumah.</p>
     </div>
     <div class="tip-card reveal">
       <span class="tip-num">4</span>
-      <span class="tip-emoji">🏪</span>
+      <span class="tip-emoji">&#127978;</span>
       <h4>Dukung Pedagang Ramah Lingkungan</h4>
       <p>Beli di toko atau pedagang yang menggunakan kemasan daun pisang, kertas, atau menyediakan pilihan tanpa plastik.</p>
     </div>
     <div class="tip-card reveal">
       <span class="tip-num">5</span>
-      <span class="tip-emoji">♻️</span>
+      <span class="tip-emoji">&#9851;</span>
       <h4>Daur Ulang Plastik Lama</h4>
       <p>Jika masih punya kantong plastik, cuci dan gunakan kembali beberapa kali sebelum membuangnya. Setiap penggunaan ulang berarti!</p>
     </div>
     <div class="tip-card reveal">
       <span class="tip-num">6</span>
-      <span class="tip-emoji">📱</span>
+      <span class="tip-emoji">&#128241;</span>
       <h4>Sebarkan Kesadaran</h4>
       <p>Bagikan informasi ini di media sosial. Satu postingan bisa menjangkau ratusan orang dan menginspirasi perubahan nyata.</p>
     </div>
   </div>
 </section>
 
-<!-- PLEDGE -->
 <section class="pledge-section" id="janji">
-  <div class="section-tag" style="background:var(--hijau-muda)">🤝 Komitmen Kita</div>
+  <div class="section-tag" style="background:var(--hijau-muda)">&#129309; Komitmen Kita</div>
   <h2 class="section-title">Mulai Hari Ini,<br><em>Kurangi Plastikmu</em></h2>
   <p>Bersama-sama kita bisa menciptakan lingkungan yang lebih bersih. Tidak perlu sempurna, yang penting mulai dan konsisten. Satu kantong tas kain sudah menyelamatkan banyak kantong plastik dari alam kita.</p>
   <div class="pledge-actions">
@@ -657,15 +643,13 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="footer-brand">Bijak<span>Plastik</span></div>
-  <p>Berdasarkan survei penggunaan kantong plastik saat berbelanja<br>oleh Muhammad Alaudin Ad'ari · Teknik Industri · Universitas Ma'arif Hasyim Latief · 2026</p>
+  <p>Berdasarkan survei penggunaan kantong plastik saat berbelanja<br>oleh Muhammad Alaudin Ad'ari &middot; Teknik Industri &middot; Universitas Ma'arif Hasyim Latief &middot; 2026</p>
   <div class="footer-credit">Dosen: Dr. Gusti Andriansyah, S.T., M.T.</div>
 </footer>
 
 <script>
-  // Scroll reveal
   const reveals = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
@@ -679,7 +663,6 @@
   }, { threshold: 0.12 });
   reveals.forEach(el => observer.observe(el));
 
-  // Bar fill animation on scroll
   const bars = document.querySelectorAll('.bar-fill');
   const barObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -692,4 +675,6 @@
   bars.forEach(b => barObserver.observe(b));
 </script>
 </body>
-</html>
+</html>"""
+
+components.html(html_content, height=800, scrolling=True)
